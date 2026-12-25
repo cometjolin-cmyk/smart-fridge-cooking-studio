@@ -27,7 +27,7 @@
 ### 1. 安裝相依套件
 確保本地環境已安裝 Node.js (v18+)：
 ```bash
-npm install
+npm install --legacy-peer-deps
 ```
 
 ### 2. 環境變數設定
